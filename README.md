@@ -41,3 +41,46 @@ alt="Lilium Rara Demo"
 />
 
 </div>
+<table>
+
+<tr>
+
+<td width="50%">
+
+<h3>Gesture Driven</h3>
+
+Control bloom, growth and wind using natural hand movements captured through your webcam.
+
+</td>
+
+<td width="50%">
+
+<h3>Procedural Rendering</h3>
+
+Every stem, petal, leaf and pollen particle is generated in real time using Canvas 2D.
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<h3>Cinematic Effects</h3>
+
+Ambient pollen, spring physics and celebration sequences create an immersive botanical experience.
+
+</td>
+
+<td>
+
+<h3>Optimized Rendering</h3>
+
+Pre-rendered atlases, object pooling and minimal allocations maintain smooth frame rates.
+
+</td>
+
+</tr>
+
+</table>
