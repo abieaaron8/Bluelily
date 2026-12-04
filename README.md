@@ -1,80 +1,72 @@
 <div align="center">
 
-<h1>Lilium Rara</h1>
+  <img src="assets/hero.gif" alt="Bluelily demo" width="100%" />
 
-<p>
-A cinematic interactive lily garden
-<p>
+  <h1>Bluelily</h1>
 
-<a href="https://github.com/yourusername/Lilium-Rara/stargazers">
-<img src="https://img.shields.io/github/stars/yourusername/Lilium-Rara?style=for-the-badge&logo=github&color=181717">
-</a>
+  <p><strong>A cinematic interactive lily garden powered by webcam gestures.</strong></p>
 
-<a href="https://github.com/yourusername/Lilium-Rara/network/members">
-<img src="https://img.shields.io/github/forks/yourusername/Lilium-Rara?style=for-the-badge&logo=github">
-</a>
+  <p>
+    Real-time hand tracking, procedural Canvas rendering, ambient particle motion,
+    and a full-bloom celebration sequence in a static-site friendly experience.
+  </p>
 
-<a href="#">
-<img src="https://img.shields.io/badge/Canvas-2D-black?style=for-the-badge">
-</a>
-
-<a href="#">
-<img src="https://img.shields.io/badge/MediaPipe-Hands-4285F4?style=for-the-badge">
-</a>
-
-<a href="#">
-<img src="https://img.shields.io/badge/JavaScript-ES2023-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-</a>
-
-</p>
-
-<img
-width="100%"
-src="assets/demo.gif"
-alt="Lilium Rara Demo"
-/>
+  <p>
+    <a href="https://bluelily.vercel.app" target="_blank">Live Demo</a>
+    ·
+    <a href="#features">Features</a>
+    ·
+    <a href="#how-it-works">How it Works</a>
+    ·
+    <a href="#architecture">Architecture</a>
+  </p>
 
 </div>
-<table>
 
-<tr>
+---
 
-<td width="50%">
+## Features
 
-<h3>Gesture Driven</h3>
+- Real-time webcam interaction
+- Hand gesture tracking with MediaPipe Hands
+- Left pinch to bloom the flower
+- Right pinch to grow the stem and bouquet
+- Horizontal hand motion to create wind and sway
+- Procedural lily rendering in Canvas 2D
+- Ambient pollen and particle effects
+- Celebration sequence on full bloom
+- Modular front-end architecture
+- Static-site friendly, no backend required
 
-Control bloom, growth and wind using natural hand movements captured through your webcam.
+## Controls
 
-</td>
+- Allow camera access to start
+- Left hand pinch: bloom
+- Right hand pinch: grow
+- Move hand horizontally: wind
+- Switch species using the top UI tabs
 
-<td width="50%">
+## How It Works
 
-<h3>Procedural Rendering</h3>
+1. The webcam provides a live mirrored video feed.
+2. MediaPipe Hands detects up to two hands in real time.
+3. Gesture logic converts hand motion into bloom, growth, and wind targets.
+4. Spring physics smooths the motion so the flower reacts naturally.
+5. The lily renderer draws the stem, leaves, petals, and flower core on a canvas overlay.
+6. Particle effects add pollen and atmosphere.
+7. When the flower reaches full bloom, the celebration sequence begins.
 
-Every stem, petal, leaf and pollen particle is generated in real time using Canvas 2D.
+## Architecture
 
-</td>
-
-</tr>
-
-<tr>
-
-<td>
-
-<h3>Cinematic Effects</h3>
-
-Ambient pollen, spring physics and celebration sequences create an immersive botanical experience.
-
-</td>
-
-<td>
-
-<h3>Optimized Rendering</h3>
-
-Pre-rendered atlases, object pooling and minimal allocations maintain smooth frame rates.
-
-</td>
-
-</tr>
-
-</table>
+```mermaid
+flowchart TD
+    A[Webcam] --> B[MediaPipe Hands]
+    B --> C[GestureTracker]
+    C --> D[Smoothed Targets]
+    D --> E[App Orchestrator]
+    E --> F[LilyRenderer]
+    E --> G[ParticleSystem]
+    E --> H[CelebrationManager]
+    F --> I[HTML5 Canvas Overlay]
+    G --> I
+    H --> I
