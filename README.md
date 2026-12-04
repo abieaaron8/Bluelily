@@ -3,13 +3,7 @@
 <h1>Lilium Rara</h1>
 
 <p>
-A cinematic interactive lily garden powered by
-<b>MediaPipe Hands</b>,
-<b>Canvas 2D</b>,
-and
-<b>procedural animation</b>.
-</p>
-
+A cinematic interactive lily garden
 <p>
 
 <a href="https://github.com/yourusername/Lilium-Rara/stargazers">
