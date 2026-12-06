@@ -37,15 +37,7 @@
 - Celebration sequence on full bloom
 - Modular front-end architecture
 - Static-site friendly, no backend required
-
-## Controls
-
-- Allow camera access to start
-- Left hand pinch: bloom
-- Right hand pinch: grow
-- Move hand horizontally: wind
-- Switch species using the top UI tabs
-
+  
 ## How It Works
 
 1. The webcam provides a live mirrored video feed.
